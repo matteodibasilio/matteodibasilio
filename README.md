@@ -21,9 +21,9 @@ Here are some ideas to get you started:
 )-->
 <p align="left">
   <a href="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff">
-    <img width="55%" src="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
+    <img width="54%" src="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
   <a href="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff">
-    <img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&hide_values=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
+    <img width="44%" src="https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&hide_values=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
 </p>
 
   

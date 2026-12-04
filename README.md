@@ -19,13 +19,19 @@ Here are some ideas to get you started:
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&hide_values=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff
 )](https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&hide_values=true&&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff
 )-->
-<p align="left">
+<!--<p align="left">
   <a href="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff">
     <img width="53.9%" src="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
   <a href="https://github-stats-extended.vercel.app/api?username=matteodibasilio&hide_rank=true&show_icons=true&include_all_commits=true&&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff">
     <img width="44.5%" src="https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&hide_values=true&theme=ambient_gradient&bg_color=45,150b2e,291759,3b4cca,8a4fff,b66dff" /></a>
-</p>
+</p>-->
 
+<p align="left">
+  <a href="https://github-stats-extended.vercel.app/api?username=matteodibasilio&show_icons=true&include_all_commits=true&theme=nightowl">
+    <img width="53.9%" src="https://github-stats-extended.vercel.app/api?username=matteodibasilio&show_icons=true&include_all_commits=true&theme=nightowl"/></a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&theme=nightowl">
+    <img width="33.0%" src="https://github-stats-extended.vercel.app/api/top-langs?username=matteodibasilio&langs_count=4&theme=nightowl"/></a>
+</p>
   
 <div style="display: inline_block"><br>
   <img align="center" alt="Teo-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
